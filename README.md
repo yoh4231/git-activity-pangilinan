@@ -1,1 +1,1 @@
-Pangilinan, Christian Albert (Team A)- August 14, 2025
+Pangilinan, Christian Albert (Team B)- August 14, 2025
